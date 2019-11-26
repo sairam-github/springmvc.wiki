@@ -11,3 +11,9 @@ This project has an implementation of,
 * A Rest controller
 * Simple config class
 * Unit tests
+
+## springrestclient
+This project has an implementation for,
+* An external service (Joke service)
+* A controller that accesses above external service
+* Unit tests
