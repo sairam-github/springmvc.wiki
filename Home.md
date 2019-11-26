@@ -2,10 +2,10 @@ Welcome to my springmvc wiki!
 
 ***
 
-# springbootdemo
+## springbootdemo
 This project has an implementation that explains Azure Application Insights integration with Spring Boot Application.
 
-# springbootpractice
+## springbootpractice
 This project has an implementation of,
 * A MVC controller
 * A Rest controller
