@@ -1,4 +1,4 @@
-Welcome to the springmvc wiki!
+Welcome to my springmvc wiki!
 
 ***
 
